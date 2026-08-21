@@ -1,0 +1,38 @@
+# Local competition data
+data/*.csv
+data/**/*.csv
+
+# Predictions, models, and large experiment artifacts
+submissions/*.csv
+outputs/
+predictions/
+artifacts/
+
+# Keep small, reviewed comparison CSVs outside the paths above.
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.pickle
+*.cbm
+models/
+
+# Local environments and caches
+.venv/
+.automl_venvs/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+tmp/
+catboost_info/
+
+# Local Git and machine-specific files
+.git/
+.env
+.env.*
+*.log
+*.zip
+
+# Temporary local curation workspace; never publish
+_working/

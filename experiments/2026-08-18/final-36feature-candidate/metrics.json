@@ -1,0 +1,85 @@
+{
+  "official_weighted_f1": 0.7425250989646999,
+  "diagnostic_macro_f1": 0.7153933102812127,
+  "accuracy": 0.8999088989317074,
+  "balanced_accuracy": 0.7348257354229711,
+  "per_class_f1": {
+    "Benign": 0.973133182591087,
+    "Brute Force": 0.8875295164704647,
+    "DDOS": 0.80524259529078,
+    "DoS": 0.6604902769162629,
+    "Infilteration": 0.2505709801374682
+  },
+  "per_class_recall": {
+    "Benign": 0.9650914336128809,
+    "Brute Force": 0.928426953400318,
+    "DDOS": 0.8734028360905426,
+    "DoS": 0.5929562593977343,
+    "Infilteration": 0.3142511946133797
+  },
+  "per_class_precision": {
+    "Benign": 0.9813100754968588,
+    "Brute Force": 0.8500831437336038,
+    "DDOS": 0.746950665048023,
+    "DoS": 0.7453849737462754,
+    "Infilteration": 0.20835058412686983
+  },
+  "per_class_support": {
+    "Benign": 3191824,
+    "Brute Force": 305045,
+    "DDOS": 550194,
+    "DoS": 518077,
+    "Infilteration": 73664
+  },
+  "prediction_distribution": {
+    "Benign": 3139071,
+    "DDOS": 643337,
+    "DoS": 412132,
+    "Brute Force": 333158,
+    "Infilteration": 111106
+  },
+  "confusion_matrix": [
+    [
+      3080402,
+      15,
+      9928,
+      13529,
+      87950
+    ],
+    [
+      73,
+      283212,
+      4,
+      21749,
+      7
+    ],
+    [
+      176,
+      0,
+      480541,
+      69477,
+      0
+    ],
+    [
+      8146,
+      49923,
+      152811,
+      307197,
+      0
+    ],
+    [
+      50274,
+      8,
+      53,
+      180,
+      23149
+    ]
+  ],
+  "best_params": {
+    "dos_boost": 1.2102981737347946,
+    "th_spec1_ddos": 0.5589189542075654,
+    "th_spec2_inf": 0.6786335006700134
+  },
+  "sha256": "8ecb5a2db831e475f626344e547406116318843f92bf1d5917f40fa076cd6e3e",
+  "elapsed_total_seconds": 6468.9
+}
