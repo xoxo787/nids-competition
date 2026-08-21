@@ -4,6 +4,10 @@ data/**/*.csv
 
 # Predictions, models, and large experiment artifacts
 submissions/*.csv
+**/train.csv
+**/test.csv
+**/submission.csv
+**/submission_final.csv
 outputs/
 predictions/
 artifacts/
