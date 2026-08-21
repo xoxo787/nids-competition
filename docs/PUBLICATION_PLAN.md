@@ -36,9 +36,9 @@ Initialize a new repository from the reviewed staging tree. The current workspac
 
 The public staging tree was initialized locally on branch `codex/github-public-prep` and first committed as `b0a5ea6` after staged diff and syntax checks. The generated-file ignore hardening was recorded in follow-up commit `47ff9c8`.
 
-### Phase 5 — User review and GitHub publication (pending)
+### Phase 5 — User review and GitHub publication (completed)
 
-The local commit exists. Only after the user reviews the file list and commit diff, supplies or confirms the GitHub repository, and explicitly approves publication should a remote be connected and pushed.
+The user reviewed the public file boundary and confirmed publication. The remote `https://github.com/xoxo787/nids-competition.git` was connected and the reviewed snapshot was pushed to the public `main` branch. The local branch `codex/github-public-prep` tracks `origin/main`.
 
 ## Proposed public tree
 

@@ -38,4 +38,4 @@ See:
 - [`scripts/README.md`](scripts/README.md)
 - [`submissions/README.md`](submissions/README.md)
 
-This directory is a local Git staging repository on branch `codex/github-public-prep`. It has local preparation commits, no configured remote, and has not been pushed to GitHub.
+This directory is the local Git staging checkout on branch `codex/github-public-prep`. The reviewed snapshot is published at [xoxo787/nids-competition](https://github.com/xoxo787/nids-competition) on the `main` branch.
