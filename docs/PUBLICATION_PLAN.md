@@ -13,11 +13,11 @@ LLM assistance should be described as a tool used for brainstorming, code drafti
 
 ## Staged workflow
 
-### Phase 1 — Freeze and inventory
+### Phase 1 — Freeze and inventory (completed)
 
 - Record path, size, modified time, and SHA-256 for all candidates.
 - Reconcile the official-metric Champion, diagnostic Champion, leaderboard-reference candidate, and team handoff hash.
-- Do not delete, move, initialize Git, or push.
+- The inventory is recorded. The four large environment/cache entries are OneDrive-managed reparse points, so deletion was not performed.
 
 ### Phase 2 — Build the public snapshot
 
@@ -30,13 +30,15 @@ Copy only reviewed code, small reports, metric definitions, sanitized notebooks,
 - Check notebook parsing and documented commands.
 - Review all files manually before the first commit.
 
-### Phase 4 — Clean Git repository
+### Phase 4 — Clean Git repository (completed locally)
 
 Initialize a new repository from the reviewed staging tree. The current workspace Git directory has no useful commits or remote and contains unreachable historical objects, so it should not be reused without an explicit recovery decision.
 
-### Phase 5 — User review and GitHub publication
+The public staging tree was initialized locally on branch `codex/github-public-prep` and committed as `b0a5ea6` after staged diff and syntax checks.
 
-Create a local commit first. Only after the user reviews the file list and commit diff should a GitHub remote be connected and pushed.
+### Phase 5 — User review and GitHub publication (pending)
+
+The local commit exists. Only after the user reviews the file list and commit diff, supplies or confirms the GitHub repository, and explicitly approves publication should a remote be connected and pushed.
 
 ## Proposed public tree
 

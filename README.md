@@ -38,4 +38,4 @@ See:
 - [`scripts/README.md`](scripts/README.md)
 - [`submissions/README.md`](submissions/README.md)
 
-This directory is a staging draft. It has not been initialized as a Git repository and has not been pushed to GitHub.
+This directory is a local Git staging repository on branch `codex/github-public-prep`. It has one local preparation commit, no configured remote, and has not been pushed to GitHub.
