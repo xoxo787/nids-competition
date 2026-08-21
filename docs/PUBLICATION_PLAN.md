@@ -34,7 +34,7 @@ Copy only reviewed code, small reports, metric definitions, sanitized notebooks,
 
 Initialize a new repository from the reviewed staging tree. The current workspace Git directory has no useful commits or remote and contains unreachable historical objects, so it should not be reused without an explicit recovery decision.
 
-The public staging tree was initialized locally on branch `codex/github-public-prep` and committed as `b0a5ea6` after staged diff and syntax checks.
+The public staging tree was initialized locally on branch `codex/github-public-prep` and first committed as `b0a5ea6` after staged diff and syntax checks. The generated-file ignore hardening was recorded in follow-up commit `47ff9c8`.
 
 ### Phase 5 — User review and GitHub publication (pending)
 
